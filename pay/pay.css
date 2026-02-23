@@ -1,0 +1,140 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  list-style: none;
+  text-decoration: none;
+}
+.container {
+  max-width: 1296px;
+  margin: 0 auto;
+}
+.header__nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.header__right {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+.header__right ul {
+  display: flex;
+  gap: 32px;
+}
+.header__right button {
+  background: #04b90b;
+  color: white;
+  width: 137px;
+  height: 44px;
+  border-radius: 8px;
+  border: none;
+}
+header {
+  padding-top: 34px;
+}
+.header__right li:nth-child(2) {
+  color: #04b90b;
+}
+.header__right li {
+  color: #777e90;
+}
+
+main {
+  padding-top: 100px;
+}
+.prompt{
+  display: flex;
+  gap: 20px;
+  padding-bottom: 30px;
+}
+.prompt input{
+  margin-top: 5px;
+  padding: 6px;
+  outline: none;
+  border-radius: 8px;
+}
+.text{
+  width: 260px;
+  padding-bottom: 30px;
+}
+.pay_method{
+  display: flex;
+  align-items: center;
+  padding-top: 30px;
+  justify-content: space-between;
+  width: 430px;
+}
+.input2 input{
+  margin-top: 5px;
+  padding: 6px;
+  outline: none;
+  border-radius: 8px;
+}
+
+.method input{
+  padding: 6px;
+  margin-top: 5px;
+  outline: none;
+  border-radius: 8px;
+}
+.card_number input{
+padding: 6px;
+  margin-top: 5px;
+  outline: none;
+  border-radius: 8px;
+  width: 370px;
+  
+}
+.card_number{
+  padding-top: 30px;
+}
+.explain {
+  padding-top: 30px;
+  display: flex;
+  gap: 30px;
+  padding-bottom: 40px;
+}
+.explain input {
+  padding: 6px;
+  margin-top: 5px;
+  outline: none;
+  border-radius: 8px;
+}
+button{
+    background: #04b90b;
+  color: white;
+  width: 137px;
+  height: 44px;
+  border-radius: 8px;
+  border: none;
+}
+
+footer {
+  margin-top: 100px;
+}
+
+.footer-foodz {
+  display: flex;
+  gap: 170px;
+}
+.title {
+  width: 336px;
+  height: 134px;
+  text-align: center;
+}
+
+.title img {
+  margin-bottom: 20px;
+}
+
+.header__burger {
+  display: none;
+}
+
+.still {
+  color: #141416;
+  font-size: 20px;
+  margin-bottom: 10px;
+}
